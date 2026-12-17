@@ -10,20 +10,21 @@
 
 ### text-to-cad/ — Text-to-CAD
 
-| 데모 | 설명 | 대표 이미지 |
-| --- | --- | --- |
-| 잠수함용 디젤 발전기 세트 | V16 터보 디젤 + 직결 발전기, 4,800 × 1,900 × 2,600 mm | `text-to-cad/views/dg_01_isometric.png` |
-| 프리깃급 전투지원함 | 전장 132 m 함정 개념 모델, 선체·상부구조·갑판 장비·추진·구획 | `text-to-cad/views/01_isometric.png` |
+| 모델 | 폴더 | 설명 | 대표 이미지 |
+| --- | --- | --- | --- |
+| 잠수함용 디젤 발전기 세트 | [`text-to-cad/diesel-generator/`](text-to-cad/diesel-generator/) | V16 터보 디젤 + 직결 발전기, 4,800 × 1,900 × 2,600 mm | `text-to-cad/diesel-generator/views/dg_01_isometric.png` |
+| 프리깃급 전투지원함 | [`text-to-cad/warship/`](text-to-cad/warship/) | 전장 132 m 함정 개념 모델, 선체·상부구조·갑판 장비·추진·구획 | `text-to-cad/warship/views/01_isometric.png` |
 
 자세한 제원, 부품 목록, 빌드 방법은 [`text-to-cad/README.md`](text-to-cad/README.md)를 보세요.
 
 ## 폴더 구조
 
 ```
-text-to-cad/      Text-to-CAD 데모
-  src/            모델 소스 (Python, build123d)
-  STEP/           생성된 STEP 파일
-  views/          렌더 이미지와 부품 목록
+text-to-cad/              Text-to-CAD 데모
+  diesel-generator/       잠수함용 디젤 발전기 세트
+    src/ STEP/ views/
+  warship/                프리깃급 전투지원함
+    src/ STEP/ views/
 ```
 
 새 데모는 주제별 폴더(예: `coding/`)를 만들어 추가하고, 위 데모 목록에 한 줄 적습니다.
