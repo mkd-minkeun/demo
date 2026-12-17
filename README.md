@@ -1,26 +1,26 @@
 # MKD Demo
 
-시연용 데모 모음입니다. 주제별로 폴더를 나눠 두고, 각 폴더에 소스와 결과물을 함께 둡니다.
+시연용 데모 모음입니다. 데모 주제마다 하위 폴더를 하나 두고, 그 안에 소스와 결과물을 함께 둡니다.
 
 ## 데모 목록
 
 | 폴더 | 주제 | 내용 |
 | --- | --- | --- |
-| [`cad/`](cad/) | Text-to-CAD | 자연어 프롬프트로 만든 개념 설계 CAD 모델 (build123d → STEP) |
+| [`text-to-cad/`](text-to-cad/) | Text-to-CAD | 자연어 프롬프트로 만든 개념 설계 CAD 모델 (build123d → STEP) |
 
-### cad/ — Text-to-CAD
+### text-to-cad/ — Text-to-CAD
 
 | 데모 | 설명 | 대표 이미지 |
 | --- | --- | --- |
-| 잠수함용 디젤 발전기 세트 | V16 터보 디젤 + 직결 발전기, 4,800 × 1,900 × 2,600 mm | `cad/views/dg_01_isometric.png` |
-| 프리깃급 전투지원함 | 전장 132 m 함정 개념 모델, 선체·상부구조·갑판 장비·추진·구획 | `cad/views/01_isometric.png` |
+| 잠수함용 디젤 발전기 세트 | V16 터보 디젤 + 직결 발전기, 4,800 × 1,900 × 2,600 mm | `text-to-cad/views/dg_01_isometric.png` |
+| 프리깃급 전투지원함 | 전장 132 m 함정 개념 모델, 선체·상부구조·갑판 장비·추진·구획 | `text-to-cad/views/01_isometric.png` |
 
-자세한 제원, 부품 목록, 빌드 방법은 [`cad/README.md`](cad/README.md)를 보세요.
+자세한 제원, 부품 목록, 빌드 방법은 [`text-to-cad/README.md`](text-to-cad/README.md)를 보세요.
 
 ## 폴더 구조
 
 ```
-cad/              Text-to-CAD 데모
+text-to-cad/      Text-to-CAD 데모
   src/            모델 소스 (Python, build123d)
   STEP/           생성된 STEP 파일
   views/          렌더 이미지와 부품 목록

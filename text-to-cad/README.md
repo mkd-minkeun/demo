@@ -4,7 +4,7 @@
 [build123d](https://build123d.readthedocs.io/) 기반 Python 스크립트로 파라메트릭하게
 정의되어 있고, STEP 파일로 내보내집니다.
 
-이 폴더(`cad/`)가 CAD 데모의 루트입니다. 아래 경로는 모두 `cad/` 기준입니다.
+이 폴더(`text-to-cad/`)가 CAD 데모의 루트입니다. 아래 경로는 모두 `text-to-cad/` 기준입니다.
 
 ## 이 저장소의 두 가지 주제
 
@@ -44,7 +44,7 @@ V16 · 4행정 · 터보차저 · 직접분사 디젤 엔진 + 직결 발전기 
 ## 디렉터리 구조
 
 ```
-cad/
+text-to-cad/
 src/          모델 소스 (Python, build123d)
   lib/        공용 치수·형상·부품 라이브러리
   dg_*.py     디젤 발전기 세트 모델
@@ -55,10 +55,10 @@ views/        렌더 이미지와 부품 목록
 
 ## 빌드
 
-[uv](https://docs.astral.sh/uv/)와 cadgen이 필요합니다. `cad/` 폴더에서 실행합니다.
+[uv](https://docs.astral.sh/uv/)와 cadgen이 필요합니다. `text-to-cad/` 폴더에서 실행합니다.
 
 ```bash
-cd cad
+cd text-to-cad
 
 # 디젤 발전기 세트 전체 (엔진·보조계통·발전기·마운팅)
 uvx --no-config --managed-python --python 3.13 --from cadgen==0.7.21 python src/dg_set.py
