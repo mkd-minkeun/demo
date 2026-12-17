@@ -12,6 +12,7 @@
 | 폴더 | 모델 | 대표 이미지 |
 | --- | --- | --- |
 | [`diesel-generator/`](diesel-generator/) | 잠수함용 디젤 발전기 세트 — V16 터보 디젤 + 직결 발전기, 4,800 × 1,900 × 2,600 mm | `diesel-generator/views/dg_01_isometric.png` |
+| [`lng-fuel-tank/`](lng-fuel-tank/) | 선박용 LNG 연료탱크 — IMO Type C 수평 원통형, R 1,400 mm, 내부 용적 약 32.8 m³ | `lng-fuel-tank/views/01_isometric.png` |
 | [`warship/`](warship/) | 프리깃급 전투지원함 — 전장 132 m 함정 개념 모델 | `warship/views/01_isometric.png` |
 
 ## 폴더 구조
@@ -24,6 +25,13 @@ text-to-cad/
       lib/        치수·형상·부품 라이브러리
     STEP/         생성된 STEP 파일 (어셈블리 + 부품별)
     views/        렌더 이미지와 부품 목록
+  lng-fuel-tank/
+    README.md
+    src/
+      lib/
+    STEP/
+    STL/
+    views/
   warship/
     README.md
     src/
@@ -42,6 +50,11 @@ text-to-cad/
 ```bash
 cd diesel-generator
 uvx --no-config --managed-python --python 3.13 --from cadgen==0.7.21 python src/dg_set.py
+```
+
+```bash
+cd lng-fuel-tank
+uvx --no-config --managed-python --python 3.13 --from cadgen==0.7.21 python src/lng_fuel_tank.py
 ```
 
 ```bash
